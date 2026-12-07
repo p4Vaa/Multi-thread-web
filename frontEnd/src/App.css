@@ -1,0 +1,56 @@
+.MainBG{
+  width: 100vw;
+  min-height: 100vh;
+  background-color:#F5F3FF ;
+  
+}
+
+.navbars{
+  position: relative;
+  top: 10px;
+  left: auto;
+  align-self: center;
+  border-radius: 50px;
+  width: 90%;
+  height: 8vh;
+  background-color: #fff;
+  padding: 0px 20px;
+  box-shadow: 0 4px 20px rgba(108, 53, 222, 0.08);
+}
+
+.pages{
+  width: 50%;
+  list-style-type: none;
+  height: 100%;
+}
+
+.page{
+  padding: 7px 15px;
+  border-radius: 6px;
+  font-weight: 500 !important;
+  transition: all 0.2s;
+}
+
+.page-active{
+  background-color: #6C35DE;
+  color: #F5F3FF;
+  font-weight: 700 !important;
+}
+
+.page:hover{
+    transform: scale(1.04);
+    background-color: rgb(241, 241, 241);
+}
+
+.page-active:hover{
+  background-color: #6C35DE !important;
+  color: #F5F3FF !important;
+  border-radius: 10px !important;
+  transform: scale(1.04) !important;
+}
+
+.BodyPage{
+  height: auto;
+  width: 100%;
+  /* background-color: red; */
+}

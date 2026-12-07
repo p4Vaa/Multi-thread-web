@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Poppins';
+}
+
+
+.d-flexS{
+    display: flex;
+    justify-content: space-between !important;
+}
+
+.d-flexSa{
+    display: flex;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+.d-flexSE{
+    display: flex;
+    justify-content: space-between !important;
+}
+.d-flexSEa{
+    display: flex;
+    justify-content: space-between !important;
+    align-items: center !important;
+}

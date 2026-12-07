@@ -1,0 +1,47 @@
+.dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 24px;
+  border: 2px dashed #c4b5fd;
+  border-radius: 16px;
+  background-color: #f8f7ff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+.dropzone:hover,
+.dragging {
+  border-color: #4f26d9;
+  background-color: #f1eeff;
+}
+
+.icon {
+  color: #4318d1;
+  margin-bottom: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #16142c;
+}
+
+.subtitle {
+  margin: 4px 0 14px;
+  font-size: 0.9rem;
+  color: #3b3854;
+}
+
+.badge {
+  padding: 5px 14px;
+  border-radius: 999px;
+  background-color: #ebe8f7;
+  color: #3b3854;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
